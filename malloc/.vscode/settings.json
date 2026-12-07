@@ -1,0 +1,6 @@
+{
+    "code-runner.executorMap": {
+        "c": "gcc -shared -fPIC hw4_112261014.c -o hw4_112261014.so && LD_PRELOAD=./hw4_112261014.so ./main"
+    },
+    "code-runner.runInTerminal": true
+}

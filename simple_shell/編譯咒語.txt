@@ -1,0 +1,2 @@
+g++ Simple_Shell.cpp -o Simple_Shell
+./Simple_Shell
